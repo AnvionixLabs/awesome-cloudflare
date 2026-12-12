@@ -103,6 +103,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [GitHub Action](https://github.com/cpilsworth/cloudflare-worker-action) - Deploy a worker on push to the master branch.
 - [Workers KV Viewer](https://github.com/jroyal/cloudflare-workers-kv-viewer) - CLI based interactive viewer for workers KV storage.
 - [Redirect Management](https://forwarding.app) - Generate redirect worker.
+- [geo-consent](https://github.com/AnvionixLabs/geo-consent) - Region-aware cookie consent and Google Consent Mode v2, with helpers that pass the visitor's country from a worker to the page.
 
 ### Recipes
 
